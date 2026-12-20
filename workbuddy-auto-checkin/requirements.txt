@@ -1,0 +1,3 @@
+# 签到主脚本（scripts/workbuddy_checkin.py）仅用 Python 标准库，零依赖。
+# 只有 workbuddy_login.py（短信登录取令牌工具）需要 requests：
+#   pip install requests
